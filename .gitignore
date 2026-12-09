@@ -1,0 +1,100 @@
+# ==============================================================
+# Build outputs
+# ==============================================================
+
+# --- PlatformIO ---
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+platformio-envs/
+
+# --- Arduino IDE 2.x / arduino-cli build artifacts ---
+build/
+.build/
+*.elf
+*.hex
+*.eep
+*.lss
+*.map
+*.bin
+
+# Compiled objects
+*.o
+*.obj
+*.a
+*.d
+
+# ==============================================================
+# IDE / editor
+# ==============================================================
+
+# VS Code / PlatformIO IDE
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+.vscode/.cortex-debug*
+*.code-workspace
+
+# Arduino IDE 2.x
+.arduinoIDE/
+
+# Others
+.idea/
+.cproject
+.project
+.settings/
+
+# ==============================================================
+# OS junk — macOS
+# ==============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.VolumeIcon.icns
+.fseventsd/
+.AppleDouble
+.LSOverride
+Icon?
+
+# ==============================================================
+# OS junk — Windows
+# ==============================================================
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.stackdump
+
+# ==============================================================
+# OS junk — Linux
+# ==============================================================
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ==============================================================
+# Backups / temp
+# ==============================================================
+*.bak
+*.tmp
+*.swp
+*.swo
+*.orig
+
+# ==============================================================
+# Secrets
+# ==============================================================
+secrets.h
+secrets.ini
+*_secret.h
+credentials.txt
