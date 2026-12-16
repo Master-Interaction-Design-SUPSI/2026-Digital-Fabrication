@@ -8,7 +8,7 @@ HijelHID_BLEKeyboard keyboard("Rewind");
 // Grove ports: yellow = signal, white = unused, black = GND
 #define PIN_NEXT      5    // next:          G5 (G4 unused)
 #define PIN_PLAY      16   // play/pause:    G16 (G17 unused)
-#define PIN_PREV      26   // previous:      G25 (G26 unused) — moved off G2 (strapping pin)
+#define PIN_PREV      2   // previous:      G2
 #define PIN_ENC_A     21   // volume wheel:  G21
 #define PIN_ENC_B     22   // volume wheel:  G22
 
