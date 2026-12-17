@@ -5,9 +5,9 @@ HijelHID_BLEKeyboard keyboard("Kitchen");
 
 // ---------- Pins ----------
 // Grove ports: yellow = signal, white = unused, black = GND
-#define PIN_NEXT      5    // next:          G5 (G4 unused)
-#define PIN_PLAY      16   // play/pause:    G16 (G17 unused)
-#define PIN_PREV      26   // previous:      G25 (G26 unused) — moved off G2 (strapping pin)
+#define PIN_NEXT      27    // next:          G5 (G4 unused)
+#define PIN_PLAY      22   // play/pause:    G16 (G17 unused)
+#define PIN_PREV      16   // previous:      G25 (G26 unused) — moved off G2 (strapping pin)
 
 
 // ---------- Buttons state ----------
@@ -50,16 +50,16 @@ void loop() {
 
     // --- Next track ---
     if (edge(PIN_NEXT, lastNext)) {
-        keyboard.tap(MEDIA_NEXT_TRACK);
+        keyboard.tap(KEY_LEFT);
     }
 
     // --- Play / pause (single button, iOS toggles) ---
     if (edge(PIN_PLAY, lastPlay)) {
-        keyboard.tap(MEDIA_PLAY_PAUSE);
+        keyboard.tap(KEY_SPACE);
     }
 
     // --- Previous track ---
     if (edge(PIN_PREV, lastPrev)) {
-        keyboard.tap(MEDIA_PREV_TRACK);
+        keyboard.tap(KEY_RIGHT);
     }
 }
